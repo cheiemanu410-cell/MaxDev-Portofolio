@@ -1,4 +1,4 @@
-# MaxDev-Portofolio
+# Modern Responsive Portfolio Website
 
 [![Live Preview](https://img.shields.io/badge/Live-Preview-blue?style=flat&logo=vercel)](https://electro.oops.wtf/)  
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat)](LICENSE)
